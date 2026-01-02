@@ -46,6 +46,7 @@ header {
     padding-bottom: 1.5rem;
 }
 
+
 main {
     background-color: #bfbdb9;
     display: grid;
@@ -183,13 +184,13 @@ svg {
     width: 40px;
     border-radius: 45px;
 }
- 
+
 /* .trending-section {
     grid-area: t;
     grid-area: 2 / 3 / 3 / 4;
-}
-
-.announcement-section {
+    }
+    
+    .announcement-section {
     grid-area: a;
     grid-area: 1 / 3 / 2 / 4;
 }
@@ -220,7 +221,8 @@ svg {
     justify-content: center;
     padding: 1rem 2rem;
     gap: 0.2rem;
-    border-left: 5px rgba(212, 43, 28, 0.679) solid;
+    border-left: 8px rgba(212, 43, 28, 0.679) solid;
+    box-shadow: 0 3px 7px #615c5c;
 }
 
 .project-icons-ctn {
@@ -247,6 +249,7 @@ svg {
     display: flex;
     flex-direction: column;
     gap: 1.5rem;
+    box-shadow: 0 3px 7px #615c5c;
 }
 
 .announcement.a1 {
@@ -267,6 +270,7 @@ svg {
     display: flex;
     flex-direction: column;
     gap: 1.58rem;
+    box-shadow: 0 3px 7px #615c5c;
 }
 
 .trend-profile {
@@ -279,3 +283,4 @@ svg {
     font-weight: 500;
     color: #000;
 }
+
